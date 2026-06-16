@@ -1,7 +1,0 @@
-ID,student_ID,course_ID,enrollmentDate,grade,attendance,status
-3001,1001,2001,2024-01-10,A,92.5,Active
-3002,1001,2002,2024-01-10,B+,88.0,Active
-3003,1002,2001,2024-01-11,A+,95.0,Active
-3004,1003,2003,2024-01-12,B,78.5,Active
-3005,1004,2004,2024-01-10,A,90.0,Active
-3006,1005,2004,2024-01-10,C,60.0,Inactive

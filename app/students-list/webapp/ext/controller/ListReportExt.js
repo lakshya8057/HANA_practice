@@ -19,6 +19,10 @@ sap.ui.define([], function () {
                             context: oController,
                             activateDraft: false,
                             tableId: "com.college.studentslist::StudentsList--fe::table::Students::LineItem-innerTable",
+                            columns: ["rollNumber", "firstName", "lastName", "email", "phone", "department", "semester", "admissionYear", "isActive"],
+                            strict: false,
+                            fieldMatchType: "label",
+                            entity: "Students",
                             debug: true
                         }
                     });

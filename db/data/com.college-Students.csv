@@ -1,6 +1,0 @@
-ID,rollNumber,firstName,lastName,email,phone,department,semester,admissionYear,isActive
-1001,MCA2401,Lakshya,Rawat,lakshya@college.com,9876543210,MCA,4,2023,true
-1002,MCA2402,Ravi,Sharma,ravi@college.com,9876543211,MCA,4,2023,true
-1003,MCA2403,Priya,Singh,priya@college.com,9876543212,MCA,2,2024,true
-1004,BCA2401,Aman,Verma,aman@college.com,9876543213,BCA,6,2022,true
-1005,BCA2402,Neha,Gupta,neha@college.com,9876543214,BCA,4,2023,false

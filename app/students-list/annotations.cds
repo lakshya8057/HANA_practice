@@ -84,6 +84,26 @@ annotate service.Students with @(
             Label : 'phone',
             Value : phone,
         },
+        {
+            $Type : 'UI.DataField',
+            Label : 'department',
+            Value : department,
+        },
+        {
+            $Type : 'UI.DataField',
+            Label : 'semester',
+            Value : semester,
+        },
+        {
+            $Type : 'UI.DataField',
+            Label : 'admissionYear',
+            Value : admissionYear,
+        },
+        {
+            $Type : 'UI.DataField',
+            Label : 'isActive',
+            Value : isActive,
+        },
     ],
 );
 

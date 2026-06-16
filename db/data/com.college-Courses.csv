@@ -1,6 +1,0 @@
-ID,courseCode,courseName,department,credits,maxStudents,instructor,isElective
-2001,MCA301,Database Management,MCA,4,60,Dr. Sharma,false
-2002,MCA302,Cloud Computing,MCA,3,50,Dr. Verma,false
-2003,MCA303,Machine Learning,MCA,4,40,Dr. Singh,true
-2004,BCA301,Web Development,BCA,3,60,Prof. Gupta,false
-2005,BCA302,Data Structures,BCA,4,55,Prof. Kumar,false

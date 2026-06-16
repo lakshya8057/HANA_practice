@@ -2,14 +2,23 @@ namespace com.college;
 
 entity Students {
     key ID          : UUID;
+    @title: 'rollNumber'
     rollNumber      : String(20);
+    @title: 'firstName'
     firstName       : String(50);
+    @title: 'lastName'
     lastName        : String(50);
+    @title: 'email'
     email           : String(100);
+    @title: 'phone'
     phone           : String(15);
+    @title: 'department'
     department      : String(50);
+    @title: 'semester'
     semester        : Integer;
+    @title: 'admissionYear'
     admissionYear   : Integer;
+    @title: 'isActive'
     isActive        : Boolean default true;
 }
 
