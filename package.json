@@ -5,11 +5,13 @@
   "dependencies": {
     "@cap-js/hana": "^2",
     "@sap/cds": "^9",
-    "express": "^4"
+    "express": "^4",
+    "ui5-cc-spreadsheetimporter": "^1.7.4"
   },
   "devDependencies": {
     "@cap-js/sqlite": "^2",
-    "cds-plugin-ui5": "^0.13.0"
+    "cds-plugin-ui5": "^0.13.0",
+    "ui5-tooling-modules": "^3.37.1"
   },
   "scripts": {
     "start": "cds-serve",
